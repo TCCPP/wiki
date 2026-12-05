@@ -490,13 +490,20 @@ int a = 2 + 3 * 4;   // 2 + (3 * 4) = 14
 int b = (2 + 3) * 4; // 20
 ```
 
-When operators have the same precedence, associativity decides the grouping. Most operators group left to right.
-Assignment operators, the ternary operator, and prefix unary operators group right to left which is why chained
-assignment works:
+When operators have the same precedence, associativity decides the grouping. Left to right means the leftmost operator
+is grouped first and right to left means the rightmost operator is grouped first.
+
+Most operators group left to right. For example:
 
 ```c++
-int c = 10 - 4 - 3 - 2; // (((10 - 4) - 3) - 2) = 1
+int c = 10 - 4 - 3;   // (10 - 4) - 3 = 3, not 10 - (4 - 3) = 9
+int d = 100 / 10 / 2; // (100 / 10) / 2 = 5, not 100 / (10 / 2) = 20
+```
 
+Assignment operators, the ternary operator, and prefix unary operators group right to left. This is why chained
+assignment works. `y = 5` is grouped first, and its result is then assigned to `x`:
+
+```c++
 int x;
 int y;
 x = y = 5; // x = (y = 5), both are now 5
