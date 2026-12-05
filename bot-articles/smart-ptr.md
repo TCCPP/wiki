@@ -26,8 +26,8 @@ use `new`/`delete` manually, which is easy to forget and hard to do correctly, e
 For example:
 ```cpp
 // Make unique array of 100 ints.
-// In practice, use auto = ...;
-std::unique_ptr<int[]> smart_ptr =
+// In practice, use auto array = ...;
+std::unique_ptr<int[]> array =
     std::make_unique<int[]>(100);
 ```
 
