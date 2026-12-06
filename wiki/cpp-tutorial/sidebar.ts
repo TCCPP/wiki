@@ -175,6 +175,10 @@ const sidebar = [
                 ],
                 collapsed: true,
             },
+            {
+                text: "Random Numbers",
+                link: "/cpp-tutorial/random",
+            },
         ],
     },
 ];
