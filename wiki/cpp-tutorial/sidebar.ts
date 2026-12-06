@@ -172,7 +172,7 @@ const sidebar = [
                 collapsed: true,
             },
             {
-                text: "Random",
+                text: "Random Numbers",
                 link: "/cpp-tutorial/random",
             },
         ],
